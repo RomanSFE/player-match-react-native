@@ -32,7 +32,8 @@ const PlayerCard = ({ image, name, title, flag, isPlaceholder }) => {
 const styles = StyleSheet.create({
   container: {
     alignItems: 'center',
-    width: 70,
+    minWidth: '15%',
+    maxWidth: '17%',
     marginHorizontal: 4
   },
   imageContainer: {

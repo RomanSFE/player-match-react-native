@@ -22,7 +22,7 @@ const BottomTabRoute = () => {
         tabBarLabelStyle: {
           fontSize: 14,
           fontWeight: '500',
-          marginTop: 6,
+          marginTop: 4,
         },
         tabBarStyle: {
           backgroundColor: '#111111ff',
@@ -91,7 +91,7 @@ const styles = StyleSheet.create({
   tabItem: {
     alignItems: 'center',
     justifyContent: 'center',
-    marginTop: 10,
+    marginTop: 8,
     height: 60,
   },
   icon: {
